@@ -4,11 +4,11 @@
   "files": {
     "appimage": {
       "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0.AppImage",
-      "hash": "sha256-dpf1TXQuMPbGR4Ylh8zJ4NMYONS2WrlFPi2dGQXucqU="
+      "hash": "sha256-q93ftOpOzlw6FWkYh+xnqfHWgQY7DfEGEfDL5dfqUS8="
     },
     "deb": {
       "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/tsuzuku-atlas_1.10.0_amd64.deb",
-      "hash": "sha256-ZCr0x/l4FbS/4N0QZ+eeUAezEj7SJ0jNFZHuhVuNO6M="
+      "hash": "sha256-DTkl0wrqUoNiMjPzMu6zRM/+OQ56/C5hvJ6H13bXisY="
     },
     "setup": {
       "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-Setup-1.10.0.exe",
