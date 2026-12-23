@@ -1,26 +1,26 @@
 {
-  "version": "1.9.0-beta-1",
-  "tag": "atlas-v1.9.0-beta-1",
+  "version": "1.10.0",
+  "tag": "atlas-v1.10.0",
   "files": {
     "appimage": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.9.0-beta-1/Tsuzuku-Atlas-1.9.0.AppImage",
-      "hash": "sha256-y/2dipJlGbvy8An+3wpUpMXXrkLiYSXShUTVaoEAXUA="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0.AppImage",
+      "hash": "sha256-dpf1TXQuMPbGR4Ylh8zJ4NMYONS2WrlFPi2dGQXucqU="
     },
     "deb": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.9.0-beta-1/tsuzuku-atlas_1.9.0_amd64.deb",
-      "hash": "sha256-aOP+pQzo6C/54rwfAg2dNi9uPj7PpqlZKthulyx/ewU="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/tsuzuku-atlas_1.10.0_amd64.deb",
+      "hash": "sha256-ZCr0x/l4FbS/4N0QZ+eeUAezEj7SJ0jNFZHuhVuNO6M="
     },
     "setup": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.9.0-beta-1/Tsuzuku-Atlas-Setup-1.9.0.exe",
-      "hash": "sha256-47A1r7evXI45az3MZq77pgN31NVVtKTfpaA2DvSS9uQ="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-Setup-1.10.0.exe",
+      "hash": "sha256-JhMSIeKidIlm7lO96IiJ0iWmtIJnYqyD1ozriD95lAM="
     },
     "portable": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.9.0-beta-1/Tsuzuku-Atlas-1.9.0-portable.exe",
-      "hash": "sha256-wIUr12Y3l+ecZIV3kWc3bf0vNe+lz1r6WMS14ilrGw8="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0-portable.exe",
+      "hash": "sha256-PnlWKILaRHT+w2IHeDQNK9FMrugyDGYBRs5Z2taXz6s="
     },
     "zip": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.9.0-beta-1/Tsuzuku-Atlas-1.9.0-win-x64.zip",
-      "hash": "sha256-f1h0GrjgFilaxGX3tfatkLIAIfhYyMpR02T6ciQ03JM="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0-win-x64.zip",
+      "hash": "sha256-qKYASIyNIp1dxaoowG0KKB/0JPmYak2LyxBw4Gt0pew="
     }
   }
 }
