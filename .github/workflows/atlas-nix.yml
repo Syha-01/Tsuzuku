@@ -1,0 +1,30 @@
+# The Nix flake follows every Atlas release by itself.
+name: Atlas for Nix
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: The Atlas release tag
+        required: true
+permissions:
+  contents: write
+concurrency: atlas-nix
+jobs:
+  update:
+    if: startsWith(github.event.release.tag_name || inputs.tag, 'atlas-v')
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: nix/update.sh "$TAG"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nix/atlas.json
+          git diff --cached --quiet || { git commit -m "Atlas ${TAG#atlas-v} for Nix"; git push; }
