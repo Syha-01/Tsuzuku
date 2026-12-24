@@ -1,130 +1,267 @@
-# Tsuzuku
+<p align="center"><img src="icon.png" width="96" alt="Tsuzuku's icon"></p>
 
-Release host for **Tsuzuku** — an Android anime app on the AniKoto source, with
-the scraper embedded on the phone. No account needed and no server between you
-and the episodes: nothing to go down between your phone and the source. The
-social side — rankings, watch parties, friends, backup — is there when you
-want it and off until you do.
+<h1 align="center">Tsuzuku</h1>
 
-[![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF4D57?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/syha01)
+<p align="center">Watch anime on your phone, TV and computer.<br>
+Sign in once, and your list and your place in every episode follow you.</p>
 
-## Direct download
+<p align="center">
+  <a href="https://nani-me-website.vercel.app"><img src="https://img.shields.io/badge/Website-FF4D57?style=for-the-badge" alt="Website"></a>
+  <a href="https://discord.gg/pT3MxSY9yd"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://nani-me-website.vercel.app/whats-new/"><img src="https://img.shields.io/badge/What's_new-333333?style=for-the-badge" alt="What's new"></a>
+  <a href="https://nani-me-website.vercel.app/roadmap/"><img src="https://img.shields.io/badge/Roadmap-333333?style=for-the-badge" alt="Roadmap"></a>
+</p>
 
-| Build | Version | Released | Size | |
-| --- | --- | --- | --- | --- |
-| **Mobile (arm64)** — phone app (Android). Chat and rooms for every show, Tsuzuku coins and the shop, rankings, watch parties, stories, friends, offline downloads, MyAnimeList and AniList sync, typeset signs, Anime4K and picture controls, picture-in-picture, English or Español, sub and dub. | v6.2.0 | 14 Nov 2026 | ~71 MB | [![Download APK](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Syha-01/Tsuzuku/releases/download/v6.2.0/tsuzuku-v6.2.0-arm64.apk) |
-| **Universal** — the same app, for older 32-bit phones as well. | v6.2.0 | 14 Nov 2026 | ~107 MB | [![Download Universal](https://img.shields.io/badge/Download-Universal-555555?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Syha-01/Tsuzuku/releases/download/v6.2.0/tsuzuku-v6.2.0-universal.apk) |
+Tsuzuku is free, with no ads, and you don't need an account. Each app finds and plays
+episodes by itself, with no server of ours in between. The apps are released here.
 
-Every build is also listed on the [**Releases**](https://github.com/Syha-01/Tsuzuku/releases) page.
+## Download
 
-### New in 6.2.0
+| | Version | Runs on | |
+| --- | --- | --- | --- |
+| **Phone** | ![Phone version](https://img.shields.io/github/v/release/Syha-01/Tsuzuku?filter=v*&label=&color=FF4D57) | Android 7 or later, about 77 MB | [**Download**](https://nani-me-website.vercel.app/apk) |
+| **Phone, 32-bit** | Same version | Older phones the file above won't install on, about 115 MB | [**Download**](https://nani-me-website.vercel.app/apk-universal) |
+| **TV** | ![TV version](https://img.shields.io/github/v/release/Syha-01/Tsuzuku?filter=tv-v*&label=&color=FF4D57) | Android TV, Google TV and Fire TV, about 20 MB | [**Download**](https://nani-me-website.vercel.app/tv) |
+| **Computer** (Tsuzuku Atlas) | ![Atlas version](https://img.shields.io/github/v/release/Syha-01/Tsuzuku?filter=atlas-v*&label=&color=FF4D57) | Windows 10 or later, and Linux | [**See the files**](https://nani-me-website.vercel.app/atlas) |
+| **LG TV** (test build) | ![LG version](https://img.shields.io/github/v/release/Syha-01/Tsuzuku?filter=lg-v*&include_prereleases&label=&color=555555) | webOS. Not tried on a real LG TV yet | [**See the files**](https://github.com/Syha-01/Tsuzuku/releases?q=LG&expanded=true) |
 
-**A new icon: the straw hat.** Plus a **speed ladder** (hold for 2x, slide for 1.5x to 3x,
-slide right to keep a speed), **screenshots** from the player, fast downloads on AniKoto,
-and everything since 6.1.1 baked in. It's a new APK: install it over the copy you have
-and everything stays. Notes on the
-[release page](https://github.com/Syha-01/Tsuzuku/releases/tag/v6.2.0).
+Every version still up is on the [Releases](https://github.com/Syha-01/Tsuzuku/releases) page.
+New versions install over the one you have and keep your list, progress and downloads.
+
+### Installing
+
+- **Phone:** open the file and allow the install when Android asks. The warning about
+  harmful files shows for any app from outside the Play Store.
+- **TV:** install the free Downloader app from your TV's app store and type **7015217**.
+- **Windows:** the file with `Setup` in its name installs the Atlas, and the one ending in
+  `portable.exe` runs without installing. Windows may ask first, because the Atlas isn't
+  signed with a paid certificate: **More info › Run anyway**.
+- **Linux:** take the `.deb` on Debian and Ubuntu. Anywhere else, take the `.AppImage` and
+  make it executable.
+- **Nix:** `nix run git+https://github.com/Syha-01/Tsuzuku.git`, or add that address to
+  your flake. `nix flake update` brings each new version.
+- **LG TV:** ask in the LG thread on [Discord](https://discord.gg/pT3MxSY9yd) if you get stuck.
+
+**On phone version 7.5 or older?** Those stopped getting fixes on 23 December 2026.
+Install the newest one over it. After that, fixes arrive by themselves, or from
+**Settings › App › Check for update**.
 
 ## Screens
 
-<p align="center">
-  <img src="screenshots/03-player.webp" width="640" alt="The player in landscape with its controls showing">
-</p>
-
-<p align="center"><b>The player</b> — landscape whichever way the rest of the app is set. Quality,
-audio track and subtitles sit in the controls rather than behind a settings gear, beside a
-<code>+85s</code> button for clearing an opening. Everything else is a gesture.</p>
+### Phone
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="screenshots/01-home.webp" width="180" alt="Home"><br><b>Home</b><br><sub>Spotlight, Continue Watching and a ranked grid</sub></td>
-<td align="center" width="25%"><img src="screenshots/02-series-detail.webp" width="180" alt="Series detail"><br><b>Series detail</b><br><sub>Rating, resume, and a countdown to the next episode</sub></td>
-<td align="center" width="25%"><img src="screenshots/04-download-picker.webp" width="180" alt="Downloading"><br><b>Downloading</b><br><sub>Pick a batch; only the sizes it comes in</sub></td>
-<td align="center" width="25%"><img src="screenshots/05-add-to-list.webp" width="180" alt="Tracking"><br><b>Tracking</b><br><sub>Watching, Later, Done or Dropped</sub></td>
+<td align="center" width="25%"><img src="screenshots/phone/home.webp" width="190" alt="Home, with the Spotlight, Continue Watching and Picked for you"><br><b>Home</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/series.webp" width="190" alt="A series page, with its rating, play button, sources and trailer"><br><b>A show</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/saved.webp" width="190" alt="Saved shows, with new episodes at the top"><br><b>Your list</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/schedule.webp" width="190" alt="The schedule, counting down to each episode"><br><b>Schedule</b></td>
 </tr>
 <tr>
-<td align="center" width="25%"><img src="screenshots/06-saved.webp" width="180" alt="Saved"><br><b>Saved</b><br><sub>Split by status, with progress against the episode count</sub></td>
-<td align="center" width="25%"><img src="screenshots/07-schedule.webp" width="180" alt="Schedule"><br><b>Schedule</b><br><sub>Estimated air times in your timezone</sub></td>
-<td align="center" width="25%"><img src="screenshots/08-search-browse.webp" width="180" alt="Search &amp; browse"><br><b>Search &amp; browse</b><br><sub>Eleven listings and forty-seven genres</sub></td>
-<td align="center" width="25%"><img src="screenshots/09-downloads.webp" width="180" alt="Downloads"><br><b>Downloads</b><br><sub>Saved episodes, playable with no internet</sub></td>
+<td align="center" width="25%"><img src="screenshots/phone/downloads.webp" width="190" alt="Downloaded shows and the space they take"><br><b>Downloads</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/party.webp" width="190" alt="A watch party with chat under the video"><br><b>Watch party</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/news.webp" width="190" alt="A news story, with the shows it mentions"><br><b>News</b></td>
+<td align="center" width="25%"><img src="screenshots/phone/titles.webp" width="190" alt="Secret titles, one earned and the rest hidden"><br><b>Secret titles</b></td>
 </tr>
 </table>
-
-<details>
-<summary><b>Settings</b> — eight sections, each one folds open on its own</summary>
-
-<br>
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="screenshots/10-settings-playback.webp" width="180" alt="Playback"><br><b>Playback</b><br><sub>Subtitle and autoplay defaults</sub></td>
-<td align="center" width="25%"><img src="screenshots/11-settings-display.webp" width="180" alt="Display"><br><b>Display</b><br><sub>Orientation, and where Saved opens</sub></td>
-<td align="center" width="25%"><img src="screenshots/12-settings-subtitles.webp" width="180" alt="Subtitles"><br><b>Subtitles</b><br><sub>Size, colour and background</sub></td>
-<td align="center" width="25%"><img src="screenshots/13-settings-downloads.webp" width="180" alt="Downloads"><br><b>Downloads</b><br><sub>Default quality, segments at once, storage used</sub></td>
-</tr>
-<tr>
-<td align="center" width="25%"><img src="screenshots/14-settings-catalogue.webp" width="180" alt="Catalogue"><br><b>Catalogue</b><br><sub>Scraper version, and clearing its cache</sub></td>
-<td align="center" width="25%"><img src="screenshots/15-settings-connection.webp" width="180" alt="Connection"><br><b>Connection</b><br><sub>Names the first step of the chain that fails</sub></td>
-<td align="center" width="25%"><img src="screenshots/16-settings-app.webp" width="180" alt="App"><br><b>App</b><br><sub>Over-the-air updates, clearing history</sub></td>
-<td align="center" width="25%"><img src="screenshots/17-settings-whats-new.webp" width="180" alt="What's new"><br><b>What's new</b><br><sub>Release notes, newest first</sub></td>
+<td align="center" width="50%"><img src="screenshots/phone/picture.webp" width="400" alt="The picture controls beside the video"><br><b>Picture controls</b></td>
+<td align="center" width="50%"><img src="screenshots/phone/party-full.webp" width="400" alt="Party messages over a full-screen episode"><br><b>Party chat in full screen</b></td>
 </tr>
 </table>
 
-</details>
+### TV
 
-## What it does
+<table>
+<tr>
+<td align="center" width="50%"><img src="screenshots/tv/home.webp" width="400" alt="Home on the TV, with the menu along the top"><br><b>Home</b></td>
+<td align="center" width="50%"><img src="screenshots/tv/series.webp" width="400" alt="A show on the TV, with its episodes beside the poster"><br><b>A show</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screenshots/tv/player.webp" width="400" alt="The TV player, with audio and subtitles open"><br><b>Player</b></td>
+<td align="center" width="50%"><img src="screenshots/tv/party.webp" width="400" alt="A watch party on the TV, with a code to scan"><br><b>Watch party</b></td>
+</tr>
+</table>
 
-- **Rankings** — join with a name, or your AniList or MyAnimeList account, and every episode you finish counts towards eight ranks, boards for today, this week and this month, a weekly challenge, and fourteen secret titles to collect. Your picture on the boards is any AniList character or a photo of your own.
-- **Watch parties** — start one from a series page or the player and everyone plays, pauses and skips with the host. Chat with quick emoji and reactions, shown in full screen too. Share a link or a code, or make it public so anyone can join from Home.
-- **Friends** — follow people from the boards to see their hours beside yours and what they are watching right now, if they share it. Share a list of shows with a link.
-- **Picture controls** — brightness, contrast, colour and sharpness in the player, or one tap on Vivid.
-- **Backup** — saved shows, progress and settings kept under your name and brought back on a new phone.
-- **Edit Home** — the lists and genres you want, in your order.
-- **Episodes saved to the phone** — pick a batch, or hold one episode to grab just that one. They play with no connection at all, subtitles included, and the progress counts the same as if you had streamed it. Downloads keep running in the background and pick up where they stopped if the app is killed.
-- **Subtitles translated on the phone** — pick Spanish or Japanese in the player's subtitle menu and the track is translated on the device itself. The language pack comes down once, after which it needs no connection. An episode can be saved with the translated track baked in, so it reads the same offline.
-- **Episodes written out to a folder** — saved episodes go to Downloads, an SD card or anywhere else on the phone, one at a time or all at once, with the subtitles inside the video (MKV) so they show in any player, on the phone or a computer.
-- **Quality switching that keeps playing** — pick a rendition mid-episode and the picture changes while the timeline doesn't. The choice is remembered across episodes.
-- **Sub and dub as separate lists**, switchable mid-watch.
-- **Subtitles rendered by the app** — size, colour and background are yours to set, and cues that drift against the video are pulled back into line.
-- **Player gestures** — double tap either side to seek and repeat taps stack into one jump, hold anywhere for 2×, drag on the left for brightness and on the right for volume. `+85s` clears a cold open plus the OP in one press.
-- **MyAnimeList and AniList** — sign in to bring your list with you and keep what you watch in step with it.
-- **Picture-in-picture** — go home mid-episode and it keeps playing in a corner, subtitles included.
-- **Continue watching, a saved list with progress, genre browsing and the airing schedule.**
-- **Updates over the air** — fixes arrive on their own; Settings → *Check for update* pulls one on demand.
+### Computer
 
-## Which device
+<table>
+<tr>
+<td align="center" width="50%"><img src="screenshots/desktop/home.webp" width="400" alt="The Atlas's Home"><br><b>Home</b></td>
+<td align="center" width="50%"><img src="screenshots/desktop/browse.webp" width="400" alt="Browse, with filters down the side"><br><b>Browse</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screenshots/desktop/sources.webp" width="400" alt="Every source that has a show, beside its episodes"><br><b>Every source</b></td>
+<td align="center" width="50%"><img src="screenshots/desktop/news.webp" width="400" alt="Anime news in the Atlas"><br><b>News</b></td>
+</tr>
+</table>
 
-The main APK is built for 64-bit ARM phones — virtually every Android phone
-from 2016 onward. Older 32-bit phones take the universal build, the same
-version. Intel-based devices and Android Studio emulators are not
-covered.
+## On your phone
 
-> Sideloaded APKs: when installing, allow "Install unknown apps" for your
-> browser or file manager. Android's "this file may harm your device" prompt is
-> normal for any APK downloaded outside the Play Store.
+### Watching
 
-### What goes online
+- **Another source takes over** at the same second if one stops.
+- **Set your defaults once:** audio, subtitles, quality, and what plays when a show doesn't
+  have your language. Any show can have its own.
+- **Quality up to 1080p.** Change it mid-episode and keep your place.
+- **Skip openings, endings and filler,** with a skip button whose length you choose.
+- **Gestures:** double tap to jump, hold for 2x and slide for up to 3x, swipe for brightness
+  and volume, pinch to zoom. Each can be changed or turned off.
+- **Picture:** brightness, contrast, colour and sharpness, one-tap presets, and Anime4K upscaling.
+- **Volume boost** up to 200% for quiet shows.
+- **Seek previews** show where you're dragging to.
+- **Keep watching while you browse,** in a small player inside the app or picture-in-picture
+  over other apps.
+- **Save a screenshot,** or send a few seconds of an episode to a chat.
 
-Only what you choose. Joining the rankings sends the show, episode number and
-length of each episode you finish. Sharing what you watch, the backup and
-problem reports are switches in **Settings → Online**, all off to begin with.
-An anonymous install count — a random id, nothing about you — can be switched
-off there too.
+### Subtitles
 
-### App won't load, or "can't reach the source"?
+- **Your own style:** font, size, colour, outline, shadow, background and position.
+- **Typesetting** draws signs and songs on the picture in their own fonts, where an episode has them.
+- **Translated on the phone** into Spanish, Japanese, Italian or Arabic. Each language
+  downloads once and then works offline.
+- **Early or late?** Drag a line onto its voice, and the rest follow.
 
-Some networks and internet providers block streaming content. If the app can't
-reach the source on your connection, a VPN usually settles it.
+### Finding something
+
+- **Choose your catalogue:** Home and search can come from KotoPlay, Re:ANIME, Gotaku, AniList,
+  MyAnimeList, AnimeAV1 (Spanish) or AnimeSalt (Hindi).
+- **Full show pages:** seasons, trailers, characters, staff, studios, tags, wallpapers, and
+  the MyAnimeList discussion for each episode.
+- **Pick for me,** for the nights you can't decide.
+- **Anime news** from five sites in one list, with trailers.
+- **A schedule** in your time zone, with reminders before an episode airs.
+
+### Your list
+
+- **MyAnimeList and AniList** are updated as you watch. AniList custom lists are there too.
+- **New episodes first,** with filters and sorting for everything you've saved.
+- **In step within seconds** on your other phone, your TV and your computer, with a Tsuzuku account.
+- **Backed up,** settings included, so a new phone can skip the setup.
+- **History and stats:** your hours, habits and shows by week, month, year or all time.
+
+### Downloads
+
+- **Batches or single episodes,** with their subtitles, in the qualities that really exist.
+- **They finish by themselves** with the app closed and the phone locked.
+- **Offline watching still counts.** Your list is updated when you're back online.
+- **Save them as video files** to a folder or SD card, with the subtitles inside.
+- **Delete once watched:** right away, after a day or after a week.
+
+### With other people
+
+- **Watch parties:** when the host plays, pauses or skips, every screen follows. Invite with
+  a link or a six-letter code, or let anyone join.
+- **Chat:** a room for every show, groups and direct messages, with GIFs, stickers, reactions
+  and translation.
+- **Friends:** compare hours and taste, and see what they're watching if they share it.
+- **Monthly stories:** your month in anime, to post or keep.
+- **Discord status** for what you're watching, if you turn it on.
+
+### Your profile
+
+- **Rankings** for today, this week and this month, eight ranks, weekly challenges and
+  fourteen secret titles.
+- **Anime Passport:** finish shows to collect stamps.
+- **Top 10:** your favourites, for friends to react to.
+- **Tsuzuku Coins:** watching earns them, and the shop has banners, frames, name styles,
+  themes and more.
+
+### Making it yours
+
+- **Themes:** presets, true black for OLED, light, or your own colours.
+- **Seven app icons,** five of them from the icon contest.
+- **Arrange Home and the tab bar,** or turn on tablet mode for big screens.
+- **Home screen widgets** for Continue Watching and new episodes.
+- **In four languages:** English, Español, Português and हिन्दी.
+- **Notifications** for new episodes, messages, replies and party invites. You choose which.
+- **Anime only** mode leaves the social side out.
+
+## On your TV
+
+You can use it without the phone app. The TV's look is by ozlerkun.
+
+- **Your phone is a remote.** Scan the code on the TV to bring your list over and send it episodes.
+- **Profiles,** so everyone at home keeps their own list and history.
+- **Continue Watching** follows your phone, AniList and MyAnimeList.
+- **Search** suggests names as you type, combines genres, and takes your voice on TVs that have it.
+- **Typesetting,** subtitle style and timing, skipping of openings and filler, and backup sources.
+- **Watch parties** on the big screen, with chat from your phone.
+- **Settings backup,** Discord status, Pick for me and the schedule.
+- **It updates itself** when you say yes.
+
+The LG test build has most of this in its own look.
+
+## On your computer
+
+Tsuzuku Atlas shows every source that has a show, in sub or dub, and plays the best one.
+
+- **Upscaling** with Anime4K and ArtCNN on your graphics card. It steps down if your
+  computer can't keep up.
+- **Servers in your own order,** and defaults for audio, subtitles and quality.
+- **Your own keyboard shortcuts,** in a text file written like mpv's.
+- **Browse** by year, season, format, score and genre.
+- **Your lists together:** Tsuzuku, AniList and MyAnimeList.
+- **The rest of Tsuzuku:** downloads, news, schedule, watch parties, chat, stats, passport,
+  top 10, shop, history and Discord status.
+- **Sources fix themselves.** When a site changes, the fix usually arrives within half an hour,
+  with nothing to download.
+
+## Sources
+
+| Source | Language | Phone | TV | Computer |
+| --- | --- | :---: | :---: | :---: |
+| KotoPlay | English sub and dub | ✓ | ✓ | ✓ |
+| HiAnime | English sub and dub | ✓ | ✓ | ✓ |
+| Re:ANIME | English sub and dub | ✓ | ✓ | ✓ |
+| KickAssAnime | English sub and dub | ✓ | ✓ | ✓ |
+| Unique Stream | English, and about a dozen dubs | ✓ | | ✓ |
+| Omoiko | English sub and dub | ✓ | | ✓ |
+| Gotaku | English sub and dub | ✓ | | ✓ |
+| AnimeAV1 | Spanish sub and dub | ✓ | ✓ | ✓ |
+| TioAnime | Spanish sub | ✓ | ✓ | ✓ |
+| TopAnimes | Portuguese sub and dub | ✓ | | ✓ |
+| AnimeSalt | Hindi dub | ✓ | ✓ | ✓ |
+
+On the phone, **Settings › Sources** turns each one on or off and sets their order.
+
+## If something won't load
+
+Some networks and internet providers block streaming sites. **Settings › Connection › Test
+connection** on the phone shows which step fails, and a VPN usually settles it.
+
+Still stuck? Write from **Settings › Contact the developer** or ask on
+[Discord](https://discord.gg/pT3MxSY9yd).
+
+## Privacy
+
+- **No ads, no tracking services,** and nothing is sold.
+- **Always sent:** that the app was opened today, with a random id and the app version.
+- **Sent unless you turn it off:** your country, from the phone and TV apps, for the
+  [map of where Tsuzuku is watched](https://nani-me-website.vercel.app/world/). It comes from
+  your time zone, not your location.
+- **Off until you turn them on:** problem reports, sharing what you're watching, and Discord status.
+- **With an account,** your list, settings, profile and messages are kept so they can follow you.
+  **Settings › Privacy** shows all of it and deletes it with one button.
+
+The full [privacy page](https://nani-me-website.vercel.app/privacy/) and
+[terms](https://nani-me-website.vercel.app/terms/) are on the website.
+
+## Supporting Tsuzuku
+
+Tsuzuku is free and stays free. If you'd like to help with servers and builds, you can chip in
+with [PayPal](https://paypal.me/Dtmartin7). The account belongs to a friend of the developer,
+who holds it for Tsuzuku, so say it's for Tsuzuku in the note.
 
 ## For developers
 
-**[MegaPlay stopped returning a stream](megaplay-fix.md)** — September 2026.
-`/stream/getSources` swapped the stream URL for an encrypted blob, so anything
-reading `sources.file` got nothing and reported it as a missing server. The fix
-is an endpoint, not a cipher: MegaPlay's own player had already moved to
-`/stream/getSourcesNew`, which still answers in plaintext.
+**[MegaPlay stopped returning a stream](megaplay-fix.md)** (September 2026).
+`/stream/getSources` swapped the stream URL for an encrypted blob, so anything reading
+`sources.file` got nothing and reported a missing server. MegaPlay's own player had already
+moved to `/stream/getSourcesNew`, which answered in plaintext.
 
-Written up for anyone else scraping AniKoto or MegaPlay — what broke, why it
-only appeared to affect some episodes, the drop-in replacement for
-`getSources`, and the CDN host that 403s video while still serving subtitles.
-There is [an offline copy](megaplay-fix.html) too.
+The write-up covers what broke, why only some episodes seemed affected, a drop-in replacement
+for `getSources`, and the CDN host that refuses video while still serving subtitles. There is
+[an offline copy](megaplay-fix.html) too.
