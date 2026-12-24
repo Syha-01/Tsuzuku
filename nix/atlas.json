@@ -1,26 +1,26 @@
 {
-  "version": "1.10.0",
-  "tag": "atlas-v1.10.0",
+  "version": "1.10.1",
+  "tag": "atlas-v1.10.1",
   "files": {
     "appimage": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0.AppImage",
-      "hash": "sha256-q93ftOpOzlw6FWkYh+xnqfHWgQY7DfEGEfDL5dfqUS8="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.1/Tsuzuku-Atlas-1.10.1.AppImage",
+      "hash": "sha256-QlWCwvqbh+bgBjbOLzd6NA1RQswD9Lm65wGNDITUC3o="
     },
     "deb": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/tsuzuku-atlas_1.10.0_amd64.deb",
-      "hash": "sha256-DTkl0wrqUoNiMjPzMu6zRM/+OQ56/C5hvJ6H13bXisY="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.1/tsuzuku-atlas_1.10.1_amd64.deb",
+      "hash": "sha256-coesDy4qwdiEdAhDUll92g0C/d4GOcwvmMInYCGxdOw="
     },
     "setup": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-Setup-1.10.0.exe",
-      "hash": "sha256-JhMSIeKidIlm7lO96IiJ0iWmtIJnYqyD1ozriD95lAM="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.1/Tsuzuku-Atlas-Setup-1.10.1.exe",
+      "hash": "sha256-VE2jDQNCEe+d6Ot9RVt32rYsvqciD2qgILF5HKg3oZk="
     },
     "portable": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0-portable.exe",
-      "hash": "sha256-PnlWKILaRHT+w2IHeDQNK9FMrugyDGYBRs5Z2taXz6s="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.1/Tsuzuku-Atlas-1.10.1-portable.exe",
+      "hash": "sha256-iHN1Yegyj5O6zC5pxvvAkl84twXlIfQHyBhvsntFrJc="
     },
     "zip": {
-      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.0/Tsuzuku-Atlas-1.10.0-win-x64.zip",
-      "hash": "sha256-qKYASIyNIp1dxaoowG0KKB/0JPmYak2LyxBw4Gt0pew="
+      "url": "https://github.com/Syha-01/Tsuzuku/releases/download/atlas-v1.10.1/Tsuzuku-Atlas-1.10.1-win-x64.zip",
+      "hash": "sha256-t9XCNU0fo2ki6a2MxTyRi2Hd6ZD2kkMLy5q8zi7Oy14="
     }
   }
 }
