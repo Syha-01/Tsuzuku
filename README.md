@@ -251,9 +251,8 @@ The full [privacy page](https://nani-me-website.vercel.app/privacy/) and
 
 ## Supporting Tsuzuku
 
-Tsuzuku is free and stays free. If you'd like to help with servers and builds, you can chip in
-with [PayPal](https://paypal.me/Dtmartin7). The account belongs to a friend of the developer,
-who holds it for Tsuzuku, so say it's for Tsuzuku in the note.
+Tsuzuku is free and stays free. If you'd like to help with servers and builds, open
+Settings › Support Tsuzuku in the app and message me, and I'll send you the details.
 
 ## For developers
 
